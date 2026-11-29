@@ -1,0 +1,58 @@
+name: Propose a dataset
+description: A release people search for that Sankhyiki does not cover yet.
+title: "[Dataset] "
+labels: ["needs-review", "dataset"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Every contribution needs a link to the **primary source**. Nothing on sankhyiki.com changes until an editor has checked it. This repository is public: do not include personal contact details.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What data, and why it matters
+    validations:
+      required: true
+  - type: input
+    id: value
+    attributes:
+      label: The figure, as printed in the source (optional)
+  - type: input
+    id: source_url
+    attributes:
+      label: Link to the source
+      description: The official release, table or report the number comes from (https://…). News stories, Wikipedia and social posts are not enough on their own.
+      placeholder: https://www.indiabudget.gov.in/…
+    validations:
+      required: true
+  - type: input
+    id: official_url
+    attributes:
+      label: Link to the official document (if the link above is a news story or summary)
+      placeholder: https://…
+  - type: input
+    id: edition
+    attributes:
+      label: Edition, table or page
+      placeholder: Expenditure Profile 2026–27, Statement 4
+    validations:
+      required: true
+  - type: input
+    id: released
+    attributes:
+      label: Release date printed on the document
+      placeholder: 1 February 2026
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Credit me as (optional)
+      description: Shown publicly if accepted. Leave blank to be credited by your GitHub handle, or write "anonymous".
+  - type: checkboxes
+    id: licence
+    attributes:
+      label: Licence and review
+      options:
+        - label: I agree Sankhyiki may publish this under CC BY 4.0, and that an editor checks it before anything on the site changes.
+          required: true
